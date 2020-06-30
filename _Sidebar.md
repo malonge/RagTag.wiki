@@ -1,7 +1,7 @@
   * [Home](https://github.com/malonge/RagTag/wiki)
   * [Installation](https://github.com/malonge/RagTag/wiki/Installation)
   * [Usage](https://github.com/malonge/RagTag#getting-started)
-    * [Correction](https://github.com/malonge/RagTag#getting-started)
+    * [Correction](https://github.com/malonge/RagTag/wiki/Correction)
     * [Scaffolding](https://github.com/malonge/RagTag#getting-started)
     * [Updating GFFs](https://github.com/malonge/RagTag#getting-started)
   * [Acknowledgments](https://github.com/malonge/RagTag#acknowledgments)
