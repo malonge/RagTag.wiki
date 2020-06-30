@@ -3,6 +3,6 @@
   * Usage
     * [Correction](https://github.com/malonge/RagTag/wiki/Correction)
     * [Scaffolding](https://github.com/malonge/RagTag/wiki/Scaffolding)
-    * [Updating GFFs](https://github.com/malonge/RagTag#getting-started)
+    * [Updating GFFs](https://github.com/malonge/RagTag/wiki/Updategff)
   * [Acknowledgments](https://github.com/malonge/RagTag/wiki/Acknowledgments)
   * [Citation](https://github.com/malonge/RagTag/wiki/Citation)
