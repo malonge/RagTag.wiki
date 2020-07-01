@@ -69,10 +69,4 @@ One can adjust the sensitivity of misassembly validation to reduce false positiv
 Currently, RagTag can only use [minimap2](https://github.com/lh3/minimap2) for read alignment. If you don't have the minimap2 executable in your PATH, you can specify the path with `--read-aligner`.
 
 ## Misassemblies vs. True Variation
-Reference-guided misassembly signatures are sometimes caused by true biological structural variation if the reference and query assemblies represent distinct genotypes (or haplotypes). This becomes more likely the more divergent the assemblies are from each other. The read validation feature should help to avoid some of these misassembly false positives, and the validation sensitivity can be tuned with [command line parameters](https://github.com/malonge/RagTag/wiki/Correction#validation-options). However, it is ultimately up to the discretion of the user to decide if misassembly correction is appropriate. One should validate all RagTag results with independent data, usually physical, optical, or genetic maps, when possible.  
-
-<br>
-<hr>
-<hr>
-
-Are these docs confusing or incomplete? Please [open an issue](https://github.com/malonge/RagTag/issues/new) and let me know.
+Reference-guided misassembly signatures are sometimes caused by true biological structural variation if the reference and query assemblies represent distinct genotypes (or haplotypes). This becomes more likely the more divergent the assemblies are from each other. The read validation feature should help to avoid some of these misassembly false positives, and the validation sensitivity can be tuned with [command line parameters](https://github.com/malonge/RagTag/wiki/Correction#validation-options). However, it is ultimately up to the discretion of the user to decide if misassembly correction is appropriate. One should validate all RagTag results with independent data (usually physical, optical, or genetic maps), when possible.
