@@ -1,0 +1,1 @@
+Are these docs confusing or incomplete? Please [open an issue](https://github.com/malonge/RagTag/issues/new) and let me know.
