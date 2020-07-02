@@ -2,7 +2,7 @@ Large structural misassemblies are common in draft eukaryotic genome assemblies.
 
 ## Usage
 
-```bash
+```
 usage: ragtag.py correct <reference.fa> <query.fa>
 
 Reference-guided misassembly correction
