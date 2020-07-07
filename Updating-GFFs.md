@@ -5,7 +5,7 @@ Update gff intvervals given a RagTag 'placement' BED file
 
 positional arguments:
   <genes.gff>      gff file
-  <ragtag2.*.agp>  placement BED file
+  <ragtag.*.agp>  placement BED file
 
 optional arguments:
   -h, --help       show this help message and exit
