@@ -1,4 +1,4 @@
-Large structural misassemblies are common in draft eukaryotic genome assemblies. RagTag offers a correction module that uses a reference genome to identify and correct potential misassemblies in a query assembly. RagTag also provides the option to verify putative misassemlies by aligning reads (from the same genotype) to the query assembly and observing read coverage near misassembly break points.
+Large structural misassemblies are common in draft eukaryotic genome assemblies. RagTag offers a correction module that uses a reference genome to identify and correct potential misassemblies in a query assembly. RagTag also provides the option to verify putative misassemblies by aligning reads (from the same genotype) to the query assembly and observing read coverage near misassembly break points. In all cases, sequence is never added or subtracted. Query sequences are only broken at points of putative misassembly.
 
 ## Usage
 
@@ -53,13 +53,13 @@ validation options:
 ```
 
 ### correction options
-The "correction options" are similar to the "scaffolding options" in the [scaffolding module](https://github.com/malonge/RagTag/wiki/Scaffolding). One can also direct RagTag to only break misassemblies between (--inter, query maps to >1 reference sequence) or within (--intra, query maps discordantly to 1 reference sequence) reference sequences.
+The "correction options" are similar to the "scaffolding options" in the [scaffolding module](https://github.com/malonge/RagTag/wiki/Scaffolding). One can also direct RagTag to only break misassemblies between (`--inter`, query maps to >1 reference sequence) or within (`--intra`, query maps discordantly to 1 reference sequence) reference sequences. If one has annotations associated with the query assembly, provide them with the `--gff` option to ensure that the query assembly is never broken within annotation intervals. `-gff` allows users to update GFF coordinates with respect to the new broken assembly using [updategff](https://github.com/malonge/RagTag/wiki/Updating-GFFs). 
 
 ### input/output options
 The "input/output options" are the same as those of the [scaffolding module](https://github.com/malonge/RagTag/wiki/Scaffolding).
 
 ### mapping options
-The "mapping options" are the same as those of the [scaffolding module](https://github.com/malonge/RagTag/wiki/Scaffolding). These refer to the whole genome mapping options, whereas read mapping options are covered next in [validation options](https://github.com/malonge/RagTag/wiki/Correction#validation-options)
+The "mapping options" are the same as those of the [scaffolding module](https://github.com/malonge/RagTag/wiki/Scaffolding). These refer to the whole genome mapping options, whereas read mapping options are covered next in [validation options](https://github.com/malonge/RagTag/wiki/Correction#validation-options).
 
 ### validation options
 Use these validation options to verify putative misassemblies by querying read coverage near misassembly break points. Without validation, the module will break at any point of reference discordance as defined by the ["correction options"](https://github.com/malonge/RagTag/wiki/Correction#correction-options). With validation, RagTag maps reads to the query assembly and verifies putative break points if they are near regions of exceptionally low or high coverage. The reads (`-R`/`-F`) used for validation should come from the same genotype as the query assembly to ensure that coverage abnormalities don't arise from true biological variation. Currently, RagTag correction only accepts short reads or error-corrected long reads (`-T`). If one has newer accurate ONT long read data, you could try using those as "error-corrected long reads", though I have not tested this myself.
@@ -68,5 +68,21 @@ One can adjust the sensitivity of misassembly validation to reduce false positiv
 
 Currently, RagTag can only use [minimap2](https://github.com/lh3/minimap2) for read alignment. If you don't have the minimap2 executable in your PATH, you can specify the path with `--read-aligner`.
 
+## Output
+All output is in `ragtag_output`, or whichever directory is specified with `-o`.
+
+**{query_prefix}.corrected.fasta**
+
+>The corrected query assembly in FASTA format.
+
+**ragtag.correction.agp**
+
+> The [AGP](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) file defining the exact coordinates of query sequence breaks. This AGP file, along with **{query_prefix}.corrected.fasta**, contains all the information needed to perfectly reconstruct the original query assembly.
+>
+> The "object" AGP field represents the original query sequences, while the "component" AGP field represents the broken query subsequences. If a query sequence was not broken, it will be represented as a single AGP line where the object and query share the same original sequence header. Some programs/databases don't like when the component and object are the same, so use the `-u` option to make the object header distinct from the component header (will also be reflected in the FASTA file), even though they represent the same sequence.
+>
+> If `-gff` was used during correction, use this AGP file to [update the GFF coordinates](https://github.com/malonge/RagTag/wiki/Updating-GFFs) to refer to the new broken query assembly. 
+
+
 ## Misassemblies vs. True Variation
-Reference-guided misassembly signatures are sometimes caused by true biological structural variation if the reference and query assemblies represent distinct genotypes (or haplotypes). This becomes more likely the more divergent the assemblies are from each other. The read validation feature should help to avoid some of these misassembly false positives, and the validation sensitivity can be tuned with [command line parameters](https://github.com/malonge/RagTag/wiki/Correction#validation-options). However, it is ultimately up to the discretion of the user to decide if misassembly correction is appropriate. One should validate all RagTag results with independent data (usually physical, optical, or genetic maps), when possible.
+Reference-guided misassembly signatures are sometimes caused by true biological structural variation if the reference and query assemblies represent distinct genotypes (or haplotypes). The read validation feature should help to avoid some of these misassembly false positives, and the validation sensitivity can be tuned with [command line parameters](https://github.com/malonge/RagTag/wiki/Correction#validation-options). However, it is ultimately up to the discretion of the user to decide if misassembly correction is appropriate. One should validate all RagTag results with independent data (usually physical, optical, or genetic maps), when possible.
