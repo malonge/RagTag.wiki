@@ -69,7 +69,7 @@ One can adjust the sensitivity of misassembly validation to reduce false positiv
 Currently, RagTag can only use [minimap2](https://github.com/lh3/minimap2) for read alignment. If you don't have the minimap2 executable in your PATH, you can specify the path with `--read-aligner`.
 
 ## Output
-All output is in `ragtag_output`, or whichever directory is specified with `-o`.
+All output is in `ragtag_output`, or whichever directory `-o` specifies.
 
 **{query_prefix}.corrected.fasta**
 
