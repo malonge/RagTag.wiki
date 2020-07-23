@@ -1,5 +1,5 @@
-![logo_small](https://github.com/malonge/RagTag/blob/master/logo/ragtag_logo_small_1.0.svg)
-  
+![logo_small](https://github.com/malonge/RagTag/blob/master/logo/ragtag_logo_small_1.5.svg)
+
   * [Home](https://github.com/malonge/RagTag/wiki)
   * [Installation](https://github.com/malonge/RagTag/wiki/Installation)
   * Usage
