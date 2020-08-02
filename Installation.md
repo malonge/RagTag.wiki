@@ -8,6 +8,11 @@
 ## Installation
 To install, choose from the following options:
 
+### conda
+```bash
+conda install -c bioconda ragtag
+```
+
 ### pip
 ```bash
 pip install RagTag
