@@ -1,3 +1,5 @@
+RagTag Version: [v1.0.1](https://github.com/malonge/RagTag/releases/tag/v1.0.1)
+
 Large structural misassemblies are common in draft eukaryotic genome assemblies. RagTag offers a correction module that uses a reference genome to identify and correct potential misassemblies in a query assembly. RagTag also provides the option to verify putative misassemblies by aligning reads (from the same genotype) to the query assembly and observing read coverage near misassembly break points. In all cases, sequence is never added or subtracted. Query sequences are only broken at points of putative misassembly.
 
 ## Usage
@@ -25,7 +27,7 @@ correction options:
   --gff <features.gff>  don't break sequences within gff intervals
 
 input/output options:
-  -o STR                output directory [ragtag_output]
+  -o PATH                output directory [./ragtag_output]
   -w                    overwrite intermediate files
   -u                    add suffix to unaltered sequence headers
 
