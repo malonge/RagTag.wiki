@@ -1,7 +1,7 @@
 RagTag offers multiple utilities for reference-guided genome assembly improvement. After [installing RagTag](https://github.com/malonge/RagTag/wiki/Installation), use the `ragtag.py` command to see a list and brief description of these utilities. 
 
 ```bash
-Version: v1.0.0
+Version: v1.0.1
 
 usage: ragtag.py <command> [options]
     
