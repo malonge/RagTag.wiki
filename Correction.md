@@ -27,7 +27,7 @@ correction options:
   --gff <features.gff>  don't break sequences within gff intervals
 
 input/output options:
-  -o PATH                output directory [./ragtag_output]
+  -o PATH               output directory [./ragtag_output]
   -w                    overwrite intermediate files
   -u                    add suffix to unaltered sequence headers
 
