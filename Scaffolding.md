@@ -1,3 +1,5 @@
+RagTag Version: [v1.0.1](https://github.com/malonge/RagTag/releases/tag/v1.0.1)
+
 Scaffolding is the process of ordering and orienting draft assembly (query) sequences into longer sequences. Gaps (stretches of "N" characters) are placed between adjacent query sequences to indicate the presence of unknown sequence. RagTag uses synteny with a more contiguous reference genome assembly to scaffold query sequences. This synteny is measured by pairwise mapping of the query and reference assemblies with either Minimap2 (default) or Nucmer. RagTag does not alter input query sequence in any way and only orders and orients sequences, joining them with gaps. 
 
 ## Usage
@@ -28,7 +30,7 @@ scaffolding options:
   -m INT               maximum inferred gap size [100000]
 
 input/output options:
-  -o STR               output directory [ragtag_output]
+  -o PATH              output directory [./ragtag_output]
   -w                   overwrite intermediate files
   -u                   add suffix to unplaced sequence headers
 
