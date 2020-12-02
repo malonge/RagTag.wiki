@@ -6,5 +6,6 @@
     * [Correction](https://github.com/malonge/RagTag/wiki/Correction)
     * [Scaffolding](https://github.com/malonge/RagTag/wiki/Scaffolding)
     * [Updating GFFs](https://github.com/malonge/RagTag/wiki/Updating-GFFs)
+    * [AGP Utilities](https://github.com/malonge/RagTag/wiki/AGP-Utilities)
   * [Acknowledgments](https://github.com/malonge/RagTag/wiki/Acknowledgments)
   * [Citation](https://github.com/malonge/RagTag/wiki/Citation)
