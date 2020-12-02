@@ -1,4 +1,4 @@
-RagTag Version: [v1.0.1](https://github.com/malonge/RagTag/releases/tag/v1.0.1)
+RagTag Version: [v1.0.2](https://github.com/malonge/RagTag/releases/tag/v1.0.2)
 
 RagTag offers utilities to break ([correction](https://github.com/malonge/RagTag/wiki/Correction)) or join ([scaffold](https://github.com/malonge/RagTag/wiki/Scaffolding)) query sequences to improve draft assemblies. For draft assemblies that have annotations describing genes and/or repeats, RagTag offers a utility to preserve and update annotation features. RagTag correction and scaffolding both produce [AGP files](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) defining the exact changes made to produce the output assembly. This AGP file can be used to perfectly update [GFF](https://m.ensembl.org/info/website/upload/gff3.html) annotation coordinates to refer to the new RagTag corrected/scaffolded assembly.       
 
