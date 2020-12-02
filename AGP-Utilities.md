@@ -5,7 +5,7 @@ The [NCBI AGP file specification](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_
 ## agp2fasta
 This utility builds sequence objects in FASTA format given an AGP file and components in FASTA format.
 
-### Usage
+#### Usage
 
 ```
 usage: ragtag.py agp2fasta <scaffolds.agp> <components.fasta>
@@ -23,7 +23,7 @@ optional arguments:
 ## agpcheck
 This utility checks that the provided AGP files are properly formatted. While `agpcheck` performs the majority of necessary checks, one should additionally use the [NCBI AGP validation tool](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Validation/) for a comprehensive validation.
 
-### Usage
+#### Usage
 
 ```
 usage: ragtag.py agpcheck <asm1.agp> [<asm2.agp> ... <asmN.agp>]
