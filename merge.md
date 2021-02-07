@@ -1,3 +1,5 @@
+RagTag Version: [v1.1.0](https://github.com/malonge/RagTag/releases/tag/v1.1.0)
+
 ** Detailed documentation coming soon! **
 
 ```
