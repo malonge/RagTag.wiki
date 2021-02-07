@@ -1,30 +1,53 @@
-RagTag Version: [v1.0.2](https://github.com/malonge/RagTag/releases/tag/v1.0.2)
+RagTag Version: [v1.1.0](https://github.com/malonge/RagTag/releases/tag/v1.1.0)
 
 Large structural misassemblies are common in draft eukaryotic genome assemblies. RagTag offers a correction module that uses a reference genome to identify and correct potential misassemblies in a query assembly. RagTag also provides the option to verify putative misassemblies by aligning reads (from the same genotype) to the query assembly and observing read coverage near misassembly break points. In all cases, sequence is never added or subtracted. Query sequences are only broken at points of putative misassembly.
 
 ## Usage
 
 ```
+RagTag: Reference-guided scaffolding and misassembly correction.
+Version: v1.1.0
+
+usage: ragtag.py <command> [options]
+    
+    assembly improvement:
+      correct         misassembly correction 
+      scaffold        synteny scaffolding
+      merge           scaffold merging
+      
+    file utilities:
+      agp2fasta       build a FASTA file from an AGP file
+      agpcheck        check for valid AGP file format
+      updategff       update gff intervals
+      
+    
+
+    options:
+      -c, --citation  
+      -v, --version
+(base) [alonge@bamdev1 00_trim]$ ragtag.py correct
 usage: ragtag.py correct <reference.fa> <query.fa>
 
 Reference-guided misassembly correction
+
+positional arguments:
+  <reference.fa>        reference fasta file (uncompressed or bgzipped)
+  <query.fa>            query fasta file (uncompressed or bgzipped)
 
 optional arguments:
   -h, --help            show this help message and exit
 
 correction options:
-  <reference.fa>        reference fasta file. must not be gzipped.
-  <query.fa>            query fasta file. must not be gzipped.
   -f INT                minimum unique alignment length [1000]
   --remove-small        remove unique alignments shorter than -f
   -q INT                minimum mapq (NA for Nucmer alignments) [10]
   -d INT                alignment merge distance [100000]
   -b INT                minimum break distance from contig ends [5000]
-  -e <exclude.txt>      list of reference headers to ignore
-  -j <skip.txt>         list of query headers to leave uncorrected
+  -e <exclude.txt>      list of reference headers to ignore [null]
+  -j <skip.txt>         list of query headers to leave uncorrected [null]
   --inter               only break misassemblies between reference sequences
   --intra               only break misassemblies within reference sequences
-  --gff <features.gff>  don't break sequences within gff intervals
+  --gff <features.gff>  don't break sequences within gff intervals [null]
 
 input/output options:
   -o PATH               output directory [./ragtag_output]
@@ -33,25 +56,18 @@ input/output options:
 
 mapping options:
   -t INT                number of minimap2 threads [1]
-  --aligner PATH        whole genome aligner executable ('nucmer' or
-                        'minimap2') [minimap2]
-  --mm2-params STR      space delimited minimap2 whole genome alignment
-                        parameters ['-x asm5']
-  --nucmer-params STR   space delimted nucmer whole genome alignment
-                        parameters ['-l 100 -c 500']
+  --aligner PATH        whole genome aligner executable ('nucmer' or 'minimap2') [minimap2]
+  --mm2-params STR      space delimited minimap2 whole genome alignment parameters ['-x asm5']
+  --nucmer-params STR   space delimted nucmer whole genome alignment parameters ['-l 100 -c 500']
 
 validation options:
-  --read-aligner PATH   read aligner executable (only 'minimap2' is allowed)
-                        [minimap2]
-  -R <reads.fasta>      validation reads. gzipped fastq or fasta allowed.
-  -F <reads.fofn>       same as '-R', but a list of files.
-  -T sr                 read type. 'sr' and 'corr' accepted for short reads
-                        and error corrected long-reads, respectively.
+  --read-aligner PATH   read aligner executable (only 'minimap2' is allowed) [minimap2]
+  -R <reads.fasta>      validation reads (uncompressed or gzipped) [null]
+  -F <reads.fofn>       same as '-R', but a list of files [null]
+  -T STR                read type. 'sr' and 'corr' accepted for short reads and error corrected long-reads, respectively [null]
   -v INT                coverage validation window size [10000]
-  --max-cov INT         break sequences at regions at or above this coverage
-                        level [AUTO]
-  --min-cov INT         break sequences at regions at or below this coverage
-                        level [AUTO]
+  --max-cov INT         break sequences at regions at or above this coverage level [AUTO]
+  --min-cov INT         break sequences at regions at or below this coverage level [AUTO]
 ```
 
 ### correction options
