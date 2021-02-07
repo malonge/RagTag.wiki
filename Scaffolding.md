@@ -1,22 +1,22 @@
-RagTag Version: [v1.0.2](https://github.com/malonge/RagTag/releases/tag/v1.0.2)
+RagTag Version: [v1.1.0](https://github.com/malonge/RagTag/releases/tag/v1.1.0)
 
 Scaffolding is the process of ordering and orienting draft assembly (query) sequences into longer sequences. Gaps (stretches of "N" characters) are placed between adjacent query sequences to indicate the presence of unknown sequence. RagTag uses synteny with a more contiguous reference genome assembly to scaffold query sequences. This synteny is measured by pairwise mapping of the query and reference assemblies with either Minimap2 (default) or Nucmer. RagTag does not alter input query sequence in any way and only orders and orients sequences, joining them with gaps. 
 
 ## Usage
 
 ```
-usage: ragtag.py scaffold <reference.fa> <query.fa>
-
 Reference-guided scaffolding
+
+positional arguments:
+  <reference.fa>       reference fasta file (uncompressed or bgzipped)
+  <query.fa>           query fasta file (uncompressed or bgzipped)
 
 optional arguments:
   -h, --help           show this help message and exit
 
 scaffolding options:
-  <reference.fa>       reference fasta file. must not be gzipped.
-  <query.fa>           query fasta file. must not be gzipped.
-  -e <exclude.txt>     list of reference headers to ignore
-  -j <skip.txt>        list of query headers to leave unplaced
+  -e <exclude.txt>     list of reference headers to ignore [null]
+  -j <skip.txt>        list of query headers to leave unplaced [null]
   -f INT               minimum unique alignment length [1000]
   --remove-small       remove unique alignments shorter than -f
   -q INT               minimum mapq (NA for Nucmer alignments) [10]
