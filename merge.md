@@ -1,4 +1,4 @@
-# Detailed documentation coming soon!
+** Detailed documentation coming soon! **
 
 ```
 Merging and reconciling scaffolds
