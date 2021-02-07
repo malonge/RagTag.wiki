@@ -5,29 +5,6 @@ Large structural misassemblies are common in draft eukaryotic genome assemblies.
 ## Usage
 
 ```
-RagTag: Reference-guided scaffolding and misassembly correction.
-Version: v1.1.0
-
-usage: ragtag.py <command> [options]
-    
-    assembly improvement:
-      correct         misassembly correction 
-      scaffold        synteny scaffolding
-      merge           scaffold merging
-      
-    file utilities:
-      agp2fasta       build a FASTA file from an AGP file
-      agpcheck        check for valid AGP file format
-      updategff       update gff intervals
-      
-    
-
-    options:
-      -c, --citation  
-      -v, --version
-(base) [alonge@bamdev1 00_trim]$ ragtag.py correct
-usage: ragtag.py correct <reference.fa> <query.fa>
-
 Reference-guided misassembly correction
 
 positional arguments:
