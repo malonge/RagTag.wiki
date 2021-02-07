@@ -25,4 +25,4 @@ usage: ragtag.py <command> [options]
       -v, --version
 ```
 
-Each utility is invoked with the `ragtag.py <command> [options]` syntax. Please refer to the Wiki for detailed documentation for the [`correct`](https://github.com/malonge/RagTag/wiki/Correction), [`scaffold`](https://github.com/malonge/RagTag/wiki/Scaffolding), , [`merge`](https://github.com/malonge/RagTag/wiki/merge), [`updategff`](https://github.com/malonge/RagTag/wiki/Updating-GFFs) and [`agp2fasta`/`agpcheck`](https://github.com/malonge/RagTag/wiki/AGP-Utilities)utilities. 
+Each utility is invoked with the `ragtag.py <command> [options]` syntax. Please refer to the Wiki for detailed documentation for the [`correct`](https://github.com/malonge/RagTag/wiki/Correction), [`scaffold`](https://github.com/malonge/RagTag/wiki/Scaffolding), [`merge`](https://github.com/malonge/RagTag/wiki/merge), [`updategff`](https://github.com/malonge/RagTag/wiki/Updating-GFFs) and [`agp2fasta`/`agpcheck`](https://github.com/malonge/RagTag/wiki/AGP-Utilities)utilities. 
