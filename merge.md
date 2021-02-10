@@ -54,7 +54,7 @@ By default, RagTag places all of the scaffolding output and intermediate files i
 Use the `-u` option to add the "_RagTag" suffix to each sequence in the scaffold output, even unplaced query sequences that have not changed. This ensures [AGP](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) compatibility with some external programs/databases. If one wants unplaced query sequences to retain their original header, do not use `-u`.
 
 ### Hi-C options
-Use `-b` to provide Hi-C alignments used to re-wieght the merging graph. Alignments must be in BAM format and sorted by read name (not by coordinate).`-r` provides a list of restriction enzymes/cut-sites used for the Hi-C experiment. Use `--list-enzymes` to find a list of acceptable restriction enzymes/sites and for more details.
+Use `-b` to provide Hi-C alignments to the assembly sequences. Alignments must be in BAM format and sorted by read name (not by coordinate).`-r` provides a list of restriction enzymes/cut-sites used for the Hi-C experiment. Use `--list-enzymes` to find a list of acceptable restriction enzymes/sites and for more details.
 
 ## Output
 All output is in `ragtag_output`, or whichever directory `-o` specifies. All RagTag `merge` files begin with the `ragtag.merge.` prefix.
