@@ -1,10 +1,10 @@
-RagTag Version: [v1.1.0](https://github.com/malonge/RagTag/releases/tag/v1.1.0)
+RagTag Version: [v1.1.1](https://github.com/malonge/RagTag/releases/tag/v1.1.1)
 
 RagTag offers multiple utilities for reference-guided genome assembly improvement. After [installing RagTag](https://github.com/malonge/RagTag/wiki/Installation), use the `ragtag.py` command to see a list and brief description of these utilities. 
 
 ```
 RagTag: Reference-guided scaffolding and misassembly correction.
-Version: v1.1.0
+Version: v1.1.1
 
 usage: ragtag.py <command> [options]
     
@@ -17,6 +17,7 @@ usage: ragtag.py <command> [options]
       agp2fasta       build a FASTA file from an AGP file
       agpcheck        check for valid AGP file format
       updategff       update gff intervals
+      asmstats        assembly statistics
       
     
 
