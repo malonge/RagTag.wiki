@@ -1,4 +1,4 @@
-RagTag Version: [v1.1.0](https://github.com/malonge/RagTag/releases/tag/v1.1.0)
+RagTag Version: [v1.1.1](https://github.com/malonge/RagTag/releases/tag/v1.1.1)
 
 The [NCBI AGP file specification](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) outlines a standard file format for building sequences ("objects") from a collection of constituent ("component") sequences. RagTag writes all of its assembly manipulation results in this AGP format. Since these files are an essential component of assembly analysis with RagTag, RagTag offers multiple AGP related utilities.
 
