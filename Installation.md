@@ -1,4 +1,4 @@
-RagTag Version: [v1.1.0](https://github.com/malonge/RagTag/releases/tag/v1.1.0)
+RagTag Version: [v1.1.1](https://github.com/malonge/RagTag/releases/tag/v1.1.1)
 
 ## Dependencies
 - [Minimap2](https://github.com/lh3/minimap2) or [Nucmer](http://mummer.sourceforge.net/)
