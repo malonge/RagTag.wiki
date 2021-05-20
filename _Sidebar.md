@@ -7,7 +7,6 @@
     * [scaffold](https://github.com/malonge/RagTag/wiki/scaffold)
     * [patch](https://github.com/malonge/RagTag/wiki/patch)
     * [merge](https://github.com/malonge/RagTag/wiki/merge)
-    * [Updating GFFs](https://github.com/malonge/RagTag/wiki/Updating-GFFs)
-    * [AGP Utilities](https://github.com/malonge/RagTag/wiki/AGP-Utilities)
+    * [file utilities](https://github.com/malonge/RagTag/wiki/file-utilities)
   * [Acknowledgments](https://github.com/malonge/RagTag/wiki/Acknowledgments)
   * [Citation](https://github.com/malonge/RagTag/wiki/Citation)
