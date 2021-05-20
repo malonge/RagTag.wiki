@@ -8,7 +8,7 @@ Welcome to the RagTag docs! RagTag is a collection of software tools for scaffol
 - Homology-based assembly [scaffolding](https://github.com/malonge/RagTag/wiki/scaffold) and [patching](https://github.com/malonge/RagTag/wiki/patch)
 - Scaffold [merging](https://github.com/malonge/RagTag/wiki/merge)
   
-Ragtag also provides [command line utilities](https://github.com/malonge/RagTag/wiki/Usage) for working with common genome assembly file formats.
+Ragtag also provides [command line utilities](https://github.com/malonge/RagTag/wiki/file-utilities) for working with common genome assembly file formats.
 
 ![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram.svg)
 
