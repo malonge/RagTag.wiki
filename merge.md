@@ -1,4 +1,4 @@
-RagTag Version: [v1.1.1](https://github.com/malonge/RagTag/releases/tag/v1.1.1)
+RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v1.1.1)
 
 Draft genome assemblies are often scaffolded multiple times using different approaches. For example, one might scaffold an assembly using different genomic maps (synteny, optical, physical, linkage, etc.), different methods, or different method parameters. RagTag `merge` is a tool to merge and reconcile different scaffoldings of the same assembly. In this way, one can leverage the advantages of multiple techniques to synergistically improve scaffolding.
 
@@ -9,7 +9,9 @@ If available, users can supply Hi-C alignments to the draft assembly to resolve 
 ## Usage
 
 ```
-Merging and reconciling scaffolds
+usage: ragtag.py merge <asm.fa> <scf1.agp> <scf2.agp> [...]
+
+Scaffold merging: derive a consensus scaffolding solution by reconciling distinct scaffoldings of 'asm.fa'
 
 positional arguments:
   <asm.fasta>           assembly fasta file (uncompressed or bgzipped)
@@ -39,7 +41,7 @@ Hi-C options:
 ```
 
 ### positional arguments
-`<asm.fasta>` is the input genome assembly that we wish to scaffold. This is followed by at least two AGP files (`<scf1.agp> <scf2.agp> [...]`), each representing an individual scaffolding of `<asm.fasta>`. AGP files provided as positional arguments are assigned a weight of 1. Every sequence in `<asm.fasta>` must be represented as a component in each AGP file. Please use [agpcheck](https://github.com/malonge/RagTag/wiki/AGP-Utilities#agpcheck) to ensure that AGP files are properly formatted.
+`<asm.fasta>` is the input genome assembly that we wish to scaffold. This is followed by at least two AGP files (`<scf1.agp> <scf2.agp> [...]`), each representing an individual scaffolding of `<asm.fasta>`. AGP files provided as positional arguments are assigned a weight of 1. Every sequence in `<asm.fasta>` must be represented as a component in each AGP file. Please use [agpcheck](https://github.com/malonge/RagTag/wiki/file-utilities#agpcheck) to ensure that AGP files are properly formatted.
 
 ### merging options
 Instead of providing AGP files as positional arguments, one can provide a list of (at least two) AGP files with `-f`. Use the second column of the provided CSV file to indicate the weight of each AGP file. Use `-j` to specify a list of assembly sequences to leave unplaced. Assembly sequences shorter than `-l` will also be left unplaced.
@@ -57,7 +59,7 @@ Use the `-u` option to add the "_RagTag" suffix to each sequence in the scaffold
 Use `-b` to provide Hi-C alignments to the assembly sequences. Alignments must be in BAM format and sorted by read name (not by coordinate).`-r` provides a list of restriction enzymes/cut-sites used for the Hi-C experiment. Use `--list-enzymes` to find a list of acceptable restriction enzymes/sites and for more details.
 
 ## Output
-All output is in `ragtag_output`, or whichever directory `-o` specifies. All RagTag `merge` files begin with the `ragtag.merge.` prefix.
+All output is in `ragtag_output`, or whichever directory `-o` specifies. All RagTag 'merge' files begin with the `ragtag.merge.` prefix.
 
 If using `-b`, Hi-C link quantification will be stored in `ragtag.merge.links`. `ragtag.merge.agp` provides the merged scaffold results and `ragtag.merge.fasta` is the associated FASTA file. Any RagTag standard error messages will be stored in `ragtag.merge.err`.
 
