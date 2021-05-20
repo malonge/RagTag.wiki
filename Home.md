@@ -1,7 +1,16 @@
-Welcome to the RagTag docs!
+RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v2.0.0)
+
+Welcome to the RagTag docs! RagTag is a collection of software tools for scaffolding and improving modern genome assemblies. Tasks include:
+
+- Homology-based misassembly [correction](https://github.com/malonge/RagTag/wiki/correct)
+- Homology-based assembly [scaffolding](https://github.com/malonge/RagTag/wiki/scaffold) and [patching](https://github.com/malonge/RagTag/wiki/patch)
+- Scaffold [merging](https://github.com/malonge/RagTag/wiki/merge)
+  
+Ragtag also provides [command line utilities](https://github.com/malonge/RagTag/wiki/Usage) for working with common genome assembly file formats.
+
+![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram.svg)
 
 
-\* May 19, 2021 - Updated docs for v2.0.0 are forthcoming
 
 
 Please use the sidebar to find detailed documentation on specific topics.  
