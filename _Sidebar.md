@@ -10,3 +10,4 @@
     * [file utilities](https://github.com/malonge/RagTag/wiki/file-utilities)
   * [Acknowledgments](https://github.com/malonge/RagTag/wiki/Acknowledgments)
   * [Citation](https://github.com/malonge/RagTag/wiki/Citation)
+  * [Glossary](https://github.com/malonge/RagTag/wiki/Glossary)
