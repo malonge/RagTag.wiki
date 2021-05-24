@@ -60,7 +60,7 @@ By default, RagTag places all of the output and intermediate files in a director
 Use the `-u` option to add the "_RagTag" suffix to each sequence in the scaffold output, even unplaced query sequences that have not changed. This ensures [AGP](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) compatibility with some external programs/databases. If one wants unplaced query sequences to retain their original header, do not use `-u`. 
 
 ### mapping options
-Use `-t` to set the number of threads Minimap2 or Unimap uses for mapping (overridden by `--mm2-params` and `--unimap-params`). This option does not apply to Nucmer alignments. If the aligner executable is not in one's PATH, or one would like to use Nucmer instead of Minimap2, use the `--aligner` option to specify the PATH of the appropriate aligner executable. The `--mm2-params`, `--unimap-params`, and `--nucmer-params` options allow one to specify custom alignment parameters for Minimap2, Unimap, and Nucmer, respectively.
+Use `-t` to set the number of threads Minimap2 or Unimap uses for mapping (overridden by `--mm2-params` and `--unimap-params`). This option does not apply to Nucmer alignments. Use the `--aligner` option to specify the PATH of the appropriate aligner executable. The `--mm2-params`, `--unimap-params`, and `--nucmer-params` options allow one to specify custom alignment parameters for Minimap2, Unimap, and Nucmer, respectively.
 
 ## Output
 All output is in `ragtag_output`, or whichever directory `-o` specifies.
