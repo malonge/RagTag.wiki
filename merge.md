@@ -1,5 +1,7 @@
 RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v1.1.1)
 
+![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram.svg)
+
 Draft genome assemblies are often scaffolded multiple times using different approaches. For example, one might scaffold an assembly using different genomic maps (synteny, optical, physical, linkage, etc.), different methods, or different method parameters. RagTag `merge` is a tool to merge and reconcile different scaffoldings of the same assembly. In this way, one can leverage the advantages of multiple techniques to synergistically improve scaffolding.
 
 Most tools write scaffolding results in the [AGP file format](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/), which encodes adjacency and gap information in a plain text file. To run RagTag merge, one must supply the assembly in FASTA format and at least two AGP files that define a scaffolding of the assembly. Each AGP file can optionally be assigned a weight, allowing users to assign the relative influence of each AGP on the final result.
