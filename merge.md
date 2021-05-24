@@ -1,6 +1,6 @@
 RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v1.1.1)
 
-![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram.svg)
+![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram_merge.svg)
 
 Draft genome assemblies are often scaffolded multiple times using different approaches. For example, one might scaffold an assembly using different genomic maps (synteny, optical, physical, linkage, etc.), different methods, or different method parameters. RagTag `merge` is a tool to merge and reconcile different scaffoldings of the same assembly. In this way, one can leverage the advantages of multiple techniques to synergistically improve scaffolding.
 
