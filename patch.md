@@ -2,8 +2,6 @@ RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v2.0.0)
 
 ![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram_patch.svg)
 
-\* May 19, 2021: Docs for RagTag 'patch' coming soon
-
 RagTag 'patch' uses one genome assembly to "[patch](https://github.com/malonge/RagTag/wiki/Glossary#patch)" another genome assembly. We define two types of patches: **Fills** and **Joins**:
 
 - **Fills** are patches that fill assembly gaps. This process is like traditional gap-filling, though it uses an assembly instead of WGS sequencing reads.
