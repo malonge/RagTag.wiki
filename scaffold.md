@@ -55,7 +55,7 @@ RagTag orders and orients sequences in `<query.fa>` according to their mappings 
 By default, RagTag appends unplaced query sequences as-is to the end of the output AGP and FASTA files. Use `-C` to concatenate all unplaced sequences (with gaps for padding) into a single scaffold called `chr0`. For gap padding generally, RagTag places 100 bp gaps between adjacent query sequences by default. Invoke `-r` to infer gap sizes from the alignments. The minimum and maximum inferred gap can be adjusted with `-g` and `-m`.
 
 ### input/output options
-By default, RagTag places all of the scaffolding output and intermediate files in a directory named `ragtag_output `, but this can be changed with `-o`. RagTag will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. Users can set `-w` to overwrite any preexisting files.
+By default, RagTag places all of the output and intermediate files in a directory named `ragtag_output `, but this can be changed with `-o`. RagTag will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. Users can set `-w` to overwrite any preexisting files.
 
 Use the `-u` option to add the "_RagTag" suffix to each sequence in the scaffold output, even unplaced query sequences that have not changed. This ensures [AGP](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) compatibility with some external programs/databases. If one wants unplaced query sequences to retain their original header, do not use `-u`. 
 
