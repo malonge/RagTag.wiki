@@ -1,5 +1,7 @@
 RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v2.0.0)
 
+![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram.svg)
+
 RagTag offers a correction module that uses a reference genome to identify and correct potential misassemblies in a query assembly. RagTag also provides the option to verify putative misassemblies by aligning reads (from the same genotype) to the query assembly and observing read coverage near misassembly break points. In all cases, sequence is never added or subtracted. Query sequences are only broken at points of putative misassembly.
 
 ## Usage
@@ -57,7 +59,7 @@ RagTag 'correct' breaks sequences in `<query.fa>` when they discordantly map to 
 One can also direct RagTag to only break misassemblies between (`--inter`, query maps to >1 reference sequence) or within (`--intra`, query maps discordantly to 1 reference sequence) reference sequences. If one has annotations associated with the query assembly, provide them with the `--gff` option to ensure that the query assembly is never broken within annotation intervals. `-gff` allows users to update GFF coordinates with respect to the new broken assembly using [updategff](https://github.com/malonge/RagTag/wiki/file-utilities#updategff). 
 
 ### input/output options
-By default, RagTag places all output and intermediate files in a directory named `ragtag_output `, but this can be changed with `-o`. RagTag will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. It also allows users to manually edit files or replace them with custom files. Users can set `-w` to overwrite any preexisting files.
+By default, RagTag places all output and intermediate files in a directory named `ragtag_output `, but this can be changed with `-o`. RagTag will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. Users can set `-w` to overwrite any preexisting files.
 
 Use the `-u` option to add the "_RagTag" suffix to each sequence in the output, even uncorrected query sequences that have not changed. This ensures [AGP](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) compatibility with some external programs/databases. If one wants uncorrected query sequences to retain their original header, do not use `-u`.
 
