@@ -9,19 +9,19 @@ RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v2.0.0)
     - networkx (2.5)
 
 ## Installation
-To install, choose from the following options:
+One can install RagTag from:
 
-### conda
+### Bioconda
 ```bash
 conda install -c bioconda ragtag
 ```
 
-### pip
+### PyPI
 ```bash
 pip install RagTag
 ```
 
-### from source
+### source
 ```bash
 git clone https://github.com/malonge/RagTag
 cd RagTag
