@@ -1,5 +1,7 @@
 RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v2.0.0)
 
+![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram.svg)
+
 RagTag offers multiple utilities for scaffolding and improving modern genome assemblies. After [installing RagTag](https://github.com/malonge/RagTag/wiki/Installation), use the `ragtag.py` command to see a list and brief description of these utilities. 
 
 ```
