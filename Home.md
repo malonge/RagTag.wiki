@@ -1,5 +1,3 @@
-\*\* May 21, 2021 - I will be updating the docs for v2.0.0 over the next week. Thank you! \*\*
-
 RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v2.0.0)
 
 ![logo_text](https://raw.githubusercontent.com/malonge/RagTag/master/logo/logo_banner.svg)
