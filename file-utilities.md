@@ -1,7 +1,5 @@
 RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v2.0.0)
 
-\* May 20, 2021 - details coming soon
-
 ## agp2fa
 This utility builds sequence objects in FASTA format given an AGP file and components in FASTA format.
 
@@ -24,6 +22,8 @@ optional arguments:
 
 This utility checks that the provided AGP files are properly formatted. While `agpcheck` performs the majority of necessary checks, one should additionally use the [NCBI AGP validation tool](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Validation/) for a comprehensive validation.
 
+If the file is invalid, an error message will be provided. Please see the [AGP specification](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) to interpret the error messages.
+
 #### Usage
 
 ```
@@ -37,9 +37,7 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
-```
-
-If the file is invalid, an error message will be provided. Please see the [AGP specification](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/) to interpret the error messages. 
+``` 
 
 ## asmstats
 This utility provides simple assembly stats for a variety of assembly file formats. Supply >1 file for a table of stats.
@@ -60,6 +58,23 @@ optional arguments:
 ```
 
 ## splitasm
+This utility splits an assembly at gaps. 'splitasm' provides an AGP file that can be used along with the output fasta file to recreate the original assembly.
+
+#### Usage
+
+```
+usage: ragtag.py splitasm <asm.fa>
+
+Split sequencs at gaps
+
+positional arguments:
+  <asm.fa>    assembly fasta file (uncompressed or bgzipped)
+
+optional arguments:
+  -h, --help  show this help message and exit
+  -n INT      minimum gap size [0]
+  -o PATH     output AGP file path [./ragtag.splitasm.agp]
+```
 
 ## delta2paf
 This utility converts a [delta](http://mummer.sourceforge.net/manual/#nucmer) file to a [PAF](https://github.com/lh3/miniasm/blob/master/PAF.md) file.
@@ -96,3 +111,21 @@ optional arguments:
 ```
 
 ## updategff
+This utility updates GFF coordinates to match a new RagTag 'correct' or 'scaffold' assembly. Since 'correct' and 'scaffold' never alter query sequences, GFF features can be exactly updated to refer to the new RagTag assembly coordinates. When updating coordinates to a corrected assembly with RagTag 'correct', be sure to use `--gff` to ensure that the query assembly is never broken inside of GFF features.
+
+This is not a tool for inexact feature "liftover" (i.e. mapping features from a reference genome to an assembly from a distinct genotype/haplotype). For this, I recommend [Liftoff](https://github.com/agshumate/Liftoff).
+
+#### Usage
+```
+usage: ragtag.py updategff [-c] <genes.gff> <ragtag.agp>
+
+Update gff intervals given a RagTag AGP file
+
+positional arguments:
+  <genes.gff>     gff file
+  <ragtag.*.agp>  agp file
+
+optional arguments:
+  -h, --help      show this help message and exit
+  -c              update for misassembly correction (ragtag.correction.agp)
+```
