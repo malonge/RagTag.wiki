@@ -1,4 +1,4 @@
-RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v2.0.0)
+RagTag Version: [v2.0.1](https://github.com/malonge/RagTag/releases/tag/v2.0.1)
 
 ![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram.svg)
 
@@ -6,15 +6,15 @@ RagTag offers multiple utilities for scaffolding and improving modern genome ass
 
 ```
 RagTag: Tools for fast and flexible genome assembly scaffolding and improvement.
-Version: v2.0.0
+Version: v2.0.1
 
 usage: ragtag.py <command> [options]
     
     assembly improvement:
-      correct         misassembly correction
-      scaffold        synteny scaffolding
+      correct         homology-based misassembly correction
+      scaffold        homology-based assembly scaffolding
+      patch           homology-based assembly patching
       merge           scaffold merging
-      patch           continuous scaffolding & gap filling
       
     file utilities:
       agp2fa          build a FASTA file from an AGP file
