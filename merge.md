@@ -1,4 +1,4 @@
-RagTag Version: [v2.0.0](https://github.com/malonge/RagTag/releases/tag/v1.1.1)
+RagTag Version: [v2.0.1](https://github.com/malonge/RagTag/releases/tag/v2.0.1)
 
 ![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram_merge.svg)
 
