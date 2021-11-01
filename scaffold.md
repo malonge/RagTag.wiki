@@ -9,7 +9,7 @@ Scaffolding is the process of ordering and orienting draft assembly (query) sequ
 ```
 usage: ragtag.py scaffold <reference.fa> <query.fa>
 
-Homology-based assembly scaffolding: Order and orient sequences in 'query.fa' by comparing them to sequences in 'reference.fa'>
+Homology-based assembly scaffolding: Order and orient sequences in 'query.fa' by comparing them to sequences in 'reference.fa'
 
 positional arguments:
   <reference.fa>       reference fasta file (uncompressed or bgzipped)
@@ -42,8 +42,8 @@ input/output options:
 mapping options:
   -t INT               number of minimap2/unimap threads [1]
   --aligner PATH       aligner executable ('nucmer', 'unimap' or 'minimap2') [minimap2]
-  --mm2-params STR     space delimited minimap2 parameters ['-x asm5']
-  --unimap-params STR  space delimited unimap parameters ['-x asm5']
+  --mm2-params STR     space delimited minimap2 parameters (overrides '-t') ['-x asm5']
+  --unimap-params STR  space delimited unimap parameters (overrides '-t') ['-x asm5']
   --nucmer-params STR  space delimted nucmer parameters ['--maxmatch -l 100 -c 500']
 ```
 
