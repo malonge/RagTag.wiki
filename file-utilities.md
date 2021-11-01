@@ -81,7 +81,7 @@ This utility converts a [delta](http://mummer.sourceforge.net/manual/#nucmer) fi
 
 #### Usage
 ```
-usage: ragtag_delta2paf.py [-h] <alns.delta>
+usage: ragtag.py delta2paf <alns.delta>
 
 Convert a Nucmer delta file to a PAF file.
 
@@ -97,7 +97,7 @@ This utility converts a [PAF](https://github.com/lh3/miniasm/blob/master/PAF.md)
 
 #### Usage
 ```
-usage: ragtag_paf2delta.py [-h] [-r PATH] [-q PATH] <with-cg.paf>
+usage: ragtag.py paf2delta <with-cg.paf>
 
 Convert a PAF file to a Nucmer delta file. PAF file lines must have CIGAR strings ('-c' when using Minimap2)
 
