@@ -9,7 +9,7 @@ RagTag offers a correction module that uses a reference genome to identify and c
 ```
 usage: ragtag.py correct <reference.fa> <query.fa>
 
-Homology-based assembly correction: Correct sequences in 'query.fa' by comparing them to sequences in 'reference.fa'>
+Homology-based misassembly correction: Correct sequences in 'query.fa' by comparing them to sequences in 'reference.fa'>
 
 positional arguments:
   <reference.fa>        reference fasta file (uncompressed or bgzipped)
@@ -38,16 +38,15 @@ input/output options:
 mapping options:
   -t INT                number of minimap2/unimap threads [1]
   --aligner PATH        whole genome aligner executable ('nucmer', 'unimap' or 'minimap2') [minimap2]
-  --mm2-params STR      space delimited minimap2 whole genome alignment parameters ['-x asm5']
-  --unimap-params STR   space delimited unimap parameters ['-x asm5']
+  --mm2-params STR      space delimited minimap2 whole genome alignment parameters (overrides '-t') ['-x asm5']
+  --unimap-params STR   space delimited unimap parameters (overrides '-t') ['-x asm5']
   --nucmer-params STR   space delimted nucmer whole genome alignment parameters ['--maxmatch -l 100 -c 500']
 
 validation options:
   --read-aligner PATH   read aligner executable (only 'minimap2' is allowed) [minimap2]
   -R <reads.fasta>      validation reads (uncompressed or gzipped) [null]
   -F <reads.fofn>       same as '-R', but a list of files [null]
-  -T STR                read type. 'sr', 'ont' and 'corr' accepted for Illumina, nanopore and error corrected long-reads, respectively
-                        [null]
+  -T STR                read type. 'sr', 'ont' and 'corr' accepted for Illumina, nanopore and error corrected long-reads, respectively [null]
   -v INT                coverage validation window size [10000]
   --max-cov INT         break sequences at regions at or above this coverage level [AUTO]
   --min-cov INT         break sequences at regions at or below this coverage level [AUTO]   
