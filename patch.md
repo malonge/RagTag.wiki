@@ -13,7 +13,7 @@ RagTag 'patch' uses one genome assembly to "[patch](https://github.com/malonge/R
 ```
 usage: ragtag.py patch <target.fa> <query.fa>
 
-Homology-based continuous assembly scaffolding and gap-filling: Make continuous joins and fill gaps in 'target.fa' using sequences from 'query.fa'
+Homology-based assembly patching: Make continuous joins and fill gaps in 'target.fa' using sequences from 'query.fa'
 
 positional arguments:
   <target.fa>          target fasta file (uncompressed or bgzipped)
@@ -42,8 +42,8 @@ input/output options:
 mapping options:
   -t INT               number of minimap2/unimap threads [1]
   --aligner PATH       aligner executable ('nucmer' (recommended), 'unimap' or 'minimap2') [nucmer]
-  --mm2-params STR     space delimited minimap2 parameters ['-x asm5']
-  --unimap-params STR  space delimited unimap parameters ['-x asm5']
+  --mm2-params STR     space delimited minimap2 parameters (overrides '-t') ['-x asm5']
+  --unimap-params STR  space delimited unimap parameters (overrides '-t') ['-x asm5']
   --nucmer-params STR  space delimted nucmer parameters ['--maxmatch -l 100 -c 500']
 ```
 
