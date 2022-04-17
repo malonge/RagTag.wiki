@@ -1,6 +1,6 @@
 - 1\. [Can RagTag work with multiple haplotypes or polyploids?](https://github.com/malonge/RagTag/wiki/FAQ#1-can-ragtag-work-with-multiple-haplotypes-or-polyploids)
 
-- 2\. [Which assembly should be the target vs. query for patching?](https://github.com/malonge/RagTag/wiki/FAQ#2-which-assembly-should-be-the-target-vs-query-for-patching?)
+- 2\. [Which assembly should be the target vs. query for patching?](https://github.com/malonge/RagTag/wiki/FAQ#2-which-assembly-should-be-the-target-vs-query-for-patching)
 
 
 ### 1. Can RagTag work with multiple haplotypes or polyploids?
