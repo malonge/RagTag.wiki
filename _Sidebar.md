@@ -11,3 +11,4 @@
   * [Acknowledgments](https://github.com/malonge/RagTag/wiki/Acknowledgments)
   * [Citation](https://github.com/malonge/RagTag/wiki/Citation)
   * [Glossary](https://github.com/malonge/RagTag/wiki/Glossary)
+  * [FAQ](https://github.com/malonge/RagTag/wiki/FAQ)
