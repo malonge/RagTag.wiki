@@ -1,3 +1,8 @@
+- 1\. [Can RagTag work with multiple haplotypes or polyploids?](https://github.com/malonge/RagTag/wiki/FAQ#1-can-ragtag-work-with-multiple-haplotypes-or-polyploids)
+
+- 2\. [Which assembly should be the target vs. query for patching?](https://github.com/malonge/RagTag/wiki/FAQ#2-which-assembly-should-be-the-target-vs-query-for-patching?)
+
+
 ### 1. Can RagTag work with multiple haplotypes or polyploids?
 Consistent with convention, RagTag expects that genome assemblies only represent one homologous genome at a time (though they may represent many homoeologous genomes). Please read Heng Li’s blog post to learn about how genome assemblies are used to represent samples with more than one haplotype. 
 
@@ -25,7 +30,7 @@ A common type of misassembly is false duplication of alleles. Though genome asse
 <br>
 
 #
-### 2. Which assembly should be the target vs. query for patching
+### 2. Which assembly should be the target vs. query for patching?
 
 Suppose you have two de novo assemblies and you would like to use one to patch the other. Which should be the "target" (the assembly being patched) and which should be the "query" (the assembly that will provide the patches)? RagTag will technically work in either direction. But in order to produce the most accurate assembly, in my opinion, there are two main things to consider.
 
