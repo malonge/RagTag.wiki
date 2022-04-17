@@ -2,6 +2,8 @@
 
 - 2\. [Which assembly should be the target vs. query for patching?](https://github.com/malonge/RagTag/wiki/FAQ#2-which-assembly-should-be-the-target-vs-query-for-patching)
 
+<br>
+
 
 ### 1. Can RagTag work with multiple haplotypes or polyploids?
 Consistent with convention, RagTag expects that genome assemblies only represent one homologous genome at a time (though they may represent many homoeologous genomes). Please read Heng Li’s blog post to learn about how genome assemblies are used to represent samples with more than one haplotype. 
